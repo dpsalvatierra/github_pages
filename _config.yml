@@ -1,0 +1,33 @@
+title: GitHub Pages Starter
+description: A lightweight Jekyll starter for personal sites, portfolios, and blogs.
+author: Your Name
+
+# For a personal site named YOUR-USERNAME.github.io, use:
+# baseurl: ""
+#
+# For a project site like YOUR-USERNAME.github.io/github_pages, use:
+# baseurl: "/github_pages"
+baseurl: "/github_pages"
+
+# For a personal site, use: https://YOUR-USERNAME.github.io
+url: "https://YOUR-USERNAME.github.io"
+
+# Theme chooser:
+# jekyll-theme-minimal
+# jekyll-theme-cayman
+# jekyll-theme-hacker
+# jekyll-theme-midnight
+# jekyll-theme-slate
+# jekyll-theme-architect
+# jekyll-theme-dinky
+# jekyll-theme-leap-day
+# jekyll-theme-merlot
+# jekyll-theme-modernist
+# jekyll-theme-tactile
+# jekyll-theme-time-machine
+theme: jekyll-theme-minimal
+
+plugins:
+  - jekyll-feed
+
+markdown: kramdown
